@@ -324,10 +324,15 @@
 > >     return true;
 > >   }
 > >   ```
-> 
+>   
 > **其他命令**
-> 
-> > 该功能也支持更复杂的脚本指令，可以参阅 [此处示例](https://github.com/LOWERTOP/Shadowrocket-First#%E7%AD%9B%E9%80%89%E8%84%9A%E6%9C%AC)
+>   
+> >   ```ruby
+> >   $server.参数='需要设置的值'
+> >   ```
+> >   其中，**参数** 代表订阅中服务器节点支持设置的参数命令，具体参数命令的名称或写法可在节点的 JSON 配置文件中查看。等号后引号内为需要设置的值，需根据实际需求填写
+> > 
+> >   筛选功能也支持更复杂的脚本指令，可以参阅 [此处示例](https://github.com/LOWERTOP/Shadowrocket-First#%E7%AD%9B%E9%80%89%E8%84%9A%E6%9C%AC)
 
 ### [代理通过/代理链](#使用目录)
 
@@ -804,11 +809,11 @@
 > 
 > * 复制 YouTube 的规则集链接
 >   ```ruby
->   https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/YouTube/YouTube.list
+>   https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/YouTube/YouTube.list
 >   ```
 > * 点击配置文件的 `ⓘ` 图标 > 规则 > 右上角 `➕`，[规则类型](#规则类型) 选择 `RULE-SET`，[规则策略](#规则策略) 选择 `PROXY`，输入框内粘贴 **规则集链接**，保存完成（规则策略可以根据需求使用其他选项或节点）
 > 
-> iOS系统没有常规分应用代理的操作，只能通过 **域名 / ip / ua** 规则实现app分流效果。可自行抓包，或者订阅 [blackmatrix7](https://github.com/blackmatrix7) 的 [规则集](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Shadowrocket)。如果引用的链接是域名集，添加规则时，[规则类型](#规则类型) 请选择 `DOMAIN-SET`
+> iOS系统没有常规分应用代理的操作，只能通过 **域名 / ip / ua** 规则实现app分流效果。可自行抓包或者订阅规则集。如果引用的链接是域名集，添加规则时，[规则类型](#规则类型) 请选择 `DOMAIN-SET`
 
 ### [更新规则集](#使用目录)
 
